@@ -3,7 +3,7 @@
   "first_bp": 3,
   "first_close": 12.43,
   "first_date": "2026-11-18",
-  "last_date": "2026-11-20",
+  "last_date": "2026-12-03",
   "name": "常山北明"
  },
  "000400": {
@@ -12,6 +12,13 @@
   "first_date": "2026-11-02",
   "last_date": "2026-11-20",
   "name": "许继电气"
+ },
+ "000409": {
+  "first_bp": 1,
+  "first_close": 10.0,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "云鼎科技"
  },
  "000410": {
   "first_bp": 3,
@@ -48,13 +55,6 @@
   "last_date": "2026-11-26",
   "name": "德龙汇能"
  },
- "000603": {
-  "first_bp": 2,
-  "first_close": 26.0,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "盛达资源"
- },
  "000628": {
   "first_bp": 3,
   "first_close": 44.66,
@@ -90,6 +90,20 @@
   "last_date": "2026-11-27",
   "name": "峨眉山Ａ"
  },
+ "000913": {
+  "first_bp": 3,
+  "first_close": 10.98,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "钱江摩托"
+ },
+ "000997": {
+  "first_bp": 3,
+  "first_close": 17.24,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "新 大 陆"
+ },
  "001201": {
   "first_bp": 2,
   "first_close": 16.91,
@@ -104,12 +118,12 @@
   "last_date": "2026-11-27",
   "name": "嘉立创"
  },
- "001314": {
-  "first_bp": 2,
-  "first_close": 39.53,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "亿道信息"
+ "001308": {
+  "first_bp": 3,
+  "first_close": 21.59,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "康冠科技"
  },
  "002026": {
   "first_bp": 1,
@@ -132,13 +146,6 @@
   "last_date": "2026-11-27",
   "name": "大港股份"
  },
- "002122": {
-  "first_bp": 1,
-  "first_close": 4.18,
-  "first_date": "2026-11-27",
-  "last_date": "2026-11-27",
-  "name": "汇洲智能"
- },
  "002226": {
   "first_bp": 1,
   "first_close": 5.89,
@@ -159,13 +166,6 @@
   "first_date": "2026-11-04",
   "last_date": "2026-11-17",
   "name": "漫步者"
- },
- "002651": {
-  "first_bp": 1,
-  "first_close": 9.56,
-  "first_date": "2026-11-27",
-  "last_date": "2026-11-27",
-  "name": "利君股份"
  },
  "002739": {
   "first_bp": 3,
@@ -188,12 +188,33 @@
   "last_date": "2026-11-30",
   "name": "地铁设计"
  },
+ "300019": {
+  "first_bp": 1,
+  "first_close": 13.25,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "硅宝科技"
+ },
  "300066": {
   "first_bp": 3,
   "first_close": 4.38,
   "first_date": "2026-12-01",
   "last_date": "2026-12-01",
   "name": "三川智慧"
+ },
+ "300130": {
+  "first_bp": 3,
+  "first_close": 17.27,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "新国都"
+ },
+ "300233": {
+  "first_bp": 3,
+  "first_close": 11.1,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "金城医药"
  },
  "300324": {
   "first_bp": 2,
@@ -208,6 +229,13 @@
   "first_date": "2026-12-01",
   "last_date": "2026-12-01",
   "name": "润和软件"
+ },
+ "300343": {
+  "first_bp": 3,
+  "first_close": 5.11,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "联创股份"
  },
  "300357": {
   "first_bp": 1,
@@ -244,6 +272,27 @@
   "last_date": "2026-11-30",
   "name": "优博讯"
  },
+ "300541": {
+  "first_bp": 1,
+  "first_close": 11.62,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "先进数通"
+ },
+ "300602": {
+  "first_bp": 2,
+  "first_close": 32.62,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "飞荣达"
+ },
+ "300613": {
+  "first_bp": 2,
+  "first_close": 87.41,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "富瀚微"
+ },
  "300622": {
   "first_bp": 3,
   "first_close": 16.36,
@@ -251,12 +300,19 @@
   "last_date": "2026-11-30",
   "name": "博士眼镜"
  },
- "300703": {
-  "first_bp": 1,
-  "first_close": 17.8,
-  "first_date": "2026-11-25",
-  "last_date": "2026-11-27",
-  "name": "创源股份"
+ "300641": {
+  "first_bp": 3,
+  "first_close": 13.42,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "正丹股份"
+ },
+ "300695": {
+  "first_bp": 2,
+  "first_close": 67.5,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "兆丰股份"
  },
  "300726": {
   "first_bp": 1,
@@ -265,19 +321,19 @@
   "last_date": "2026-12-01",
   "name": "宏达电子"
  },
- "300751": {
-  "first_bp": 3,
-  "first_close": 133.81,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "迈为股份"
- },
  "300759": {
   "first_bp": 3,
   "first_close": 45.4,
   "first_date": "2026-11-27",
   "last_date": "2026-11-27",
   "name": "康龙化成"
+ },
+ "300768": {
+  "first_bp": 1,
+  "first_close": 15.56,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "迪普科技"
  },
  "300770": {
   "first_bp": 2,
@@ -286,19 +342,19 @@
   "last_date": "2026-11-16",
   "name": "新媒股份"
  },
+ "300773": {
+  "first_bp": 3,
+  "first_close": 14.07,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "拉卡拉"
+ },
  "300783": {
   "first_bp": 3,
   "first_close": 17.12,
   "first_date": "2026-12-01",
   "last_date": "2026-12-01",
   "name": "三只松鼠"
- },
- "300788": {
-  "first_bp": 3,
-  "first_close": 34.91,
-  "first_date": "2026-11-30",
-  "last_date": "2026-12-01",
-  "name": "中信出版"
  },
  "300829": {
   "first_bp": 3,
@@ -309,9 +365,9 @@
  },
  "300852": {
   "first_bp": 2,
-  "first_close": 57.94,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
+  "first_close": 57.84,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
   "name": "四会富仕"
  },
  "300873": {
@@ -353,7 +409,7 @@
   "first_bp": 2,
   "first_close": 28.09,
   "first_date": "2026-11-18",
-  "last_date": "2026-11-26",
+  "last_date": "2026-12-03",
   "name": "肇民科技"
  },
  "301101": {
@@ -374,7 +430,7 @@
   "first_bp": 3,
   "first_close": 16.78,
   "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "name": "中科江南"
  },
  "301168": {
@@ -395,7 +451,7 @@
   "first_bp": 2,
   "first_close": 43.85,
   "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "name": "同星科技"
  },
  "301256": {
@@ -409,14 +465,14 @@
   "first_bp": 3,
   "first_close": 66.66,
   "first_date": "2026-11-23",
-  "last_date": "2026-11-25",
+  "last_date": "2026-12-03",
   "name": "恒工精密"
  },
  "301265": {
   "first_bp": 3,
   "first_close": 24.79,
   "first_date": "2026-11-23",
-  "last_date": "2026-11-26",
+  "last_date": "2026-12-03",
   "name": "华新科技"
  },
  "301269": {
@@ -439,13 +495,6 @@
   "first_date": "2026-11-30",
   "last_date": "2026-11-30",
   "name": "金道科技"
- },
- "301301": {
-  "first_bp": 1,
-  "first_close": 8.56,
-  "first_date": "2026-11-30",
-  "last_date": "2026-11-30",
-  "name": "川宁生物"
  },
  "301316": {
   "first_bp": 1,
@@ -482,13 +531,6 @@
   "last_date": "2026-11-03",
   "name": "宇通客车"
  },
- "600130": {
-  "first_bp": 3,
-  "first_close": 3.96,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "波导股份"
- },
  "600177": {
   "first_bp": 1,
   "first_close": 9.03,
@@ -502,6 +544,13 @@
   "first_date": "2026-11-27",
   "last_date": "2026-11-27",
   "name": "珠免集团"
+ },
+ "600230": {
+  "first_bp": 3,
+  "first_close": 11.46,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "沧州大化"
  },
  "600285": {
   "first_bp": 1,
@@ -517,19 +566,12 @@
   "last_date": "2026-11-24",
   "name": "平高电气"
  },
- "600345": {
-  "first_bp": 3,
-  "first_close": 36.58,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "长江通信"
- },
- "600392": {
-  "first_bp": 3,
-  "first_close": 15.51,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "盛和资源"
+ "600356": {
+  "first_bp": 1,
+  "first_close": 10.16,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "恒丰纸业"
  },
  "600398": {
   "first_bp": 1,
@@ -537,6 +579,13 @@
   "first_date": "2026-11-03",
   "last_date": "2026-11-25",
   "name": "海澜之家"
+ },
+ "600408": {
+  "first_bp": 2,
+  "first_close": 3.84,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "安泰集团"
  },
  "600467": {
   "first_bp": 1,
@@ -580,6 +629,13 @@
   "last_date": "2026-11-25",
   "name": "青岛啤酒"
  },
+ "600611": {
+  "first_bp": 1,
+  "first_close": 4.37,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "大众交通"
+ },
  "600619": {
   "first_bp": 3,
   "first_close": 13.1,
@@ -594,12 +650,26 @@
   "last_date": "2026-11-17",
   "name": "苏美达"
  },
- "600814": {
+ "600727": {
+  "first_bp": 3,
+  "first_close": 6.7,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "鲁北化工"
+ },
+ "600826": {
   "first_bp": 1,
-  "first_close": 9.19,
-  "first_date": "2026-11-26",
-  "last_date": "2026-11-27",
-  "name": "杭州解百"
+  "first_close": 9.05,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "兰生股份"
+ },
+ "600850": {
+  "first_bp": 1,
+  "first_close": 14.4,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "电科数字"
  },
  "600863": {
   "first_bp": 1,
@@ -607,6 +677,13 @@
   "first_date": "2026-11-19",
   "last_date": "2026-11-19",
   "name": "华能蒙电"
+ },
+ "600895": {
+  "first_bp": 1,
+  "first_close": 28.56,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "张江高科"
  },
  "600930": {
   "first_bp": 3,
@@ -678,6 +755,13 @@
   "last_date": "2026-11-17",
   "name": "中国汽研"
  },
+ "603095": {
+  "first_bp": 3,
+  "first_close": 11.74,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "越剑智能"
+ },
  "603105": {
   "first_bp": 3,
   "first_close": 7.57,
@@ -685,12 +769,26 @@
   "last_date": "2026-12-01",
   "name": "芯能科技"
  },
+ "603118": {
+  "first_bp": 2,
+  "first_close": 14.79,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "共进股份"
+ },
  "603170": {
   "first_bp": 1,
   "first_close": 14.16,
   "first_date": "2026-11-17",
   "last_date": "2026-11-17",
   "name": "宝立食品"
+ },
+ "603187": {
+  "first_bp": 3,
+  "first_close": 10.5,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "海容冷链"
  },
  "603199": {
   "first_bp": 3,
@@ -720,13 +818,6 @@
   "last_date": "2026-11-26",
   "name": "移远通信"
  },
- "603267": {
-  "first_bp": 3,
-  "first_close": 37.62,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "鸿远电子"
- },
  "603305": {
   "first_bp": 1,
   "first_close": 12.42,
@@ -755,12 +846,26 @@
   "last_date": "2026-11-26",
   "name": "百傲化学"
  },
+ "603373": {
+  "first_bp": 1,
+  "first_close": 47.63,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "安邦护卫"
+ },
  "603386": {
   "first_bp": 1,
   "first_close": 17.19,
   "first_date": "2026-12-01",
   "last_date": "2026-12-01",
   "name": "骏亚科技"
+ },
+ "603583": {
+  "first_bp": 1,
+  "first_close": 30.64,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "捷昌驱动"
  },
  "603587": {
   "first_bp": 2,
@@ -780,7 +885,7 @@
   "first_bp": 3,
   "first_close": 28.2,
   "first_date": "2026-11-26",
-  "last_date": "2026-11-26",
+  "last_date": "2026-12-03",
   "name": "亿嘉和"
  },
  "603667": {
@@ -815,7 +920,7 @@
   "first_bp": 1,
   "first_close": 13.09,
   "first_date": "2026-11-12",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "name": "好莱客"
  },
  "603931": {
@@ -825,6 +930,13 @@
   "last_date": "2026-11-27",
   "name": "格林达"
  },
+ "603948": {
+  "first_bp": 2,
+  "first_close": 20.96,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "建业股份"
+ },
  "603960": {
   "first_bp": 1,
   "first_close": 20.46,
@@ -832,12 +944,26 @@
   "last_date": "2026-11-26",
   "name": "克来机电"
  },
+ "603977": {
+  "first_bp": 1,
+  "first_close": 10.36,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "国泰集团"
+ },
  "605018": {
   "first_bp": 1,
   "first_close": 13.03,
   "first_date": "2026-11-25",
   "last_date": "2026-11-25",
   "name": "长华集团"
+ },
+ "605090": {
+  "first_bp": 3,
+  "first_close": 27.92,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "九丰能源"
  },
  "605338": {
   "first_bp": 1,
@@ -878,7 +1004,7 @@
   "first_bp": 1,
   "first_close": 246.01,
   "first_date": "2026-11-30",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "name": "安集科技"
  },
  "688069": {
@@ -887,13 +1013,6 @@
   "first_date": "2026-11-30",
   "last_date": "2026-11-30",
   "name": "德林海"
- },
- "688090": {
-  "first_bp": 2,
-  "first_close": 56.37,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "瑞松科技"
  },
  "688097": {
   "first_bp": 1,
@@ -909,13 +1028,6 @@
   "last_date": "2026-12-01",
   "name": "石头科技"
  },
- "688209": {
-  "first_bp": 3,
-  "first_close": 23.3,
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-01",
-  "name": "英集芯"
- },
  "688235": {
   "first_bp": 3,
   "first_close": 274.0,
@@ -929,6 +1041,13 @@
   "first_date": "2026-11-30",
   "last_date": "2026-11-30",
   "name": "诺禾致源"
+ },
+ "688337": {
+  "first_bp": 1,
+  "first_close": 38.7,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "普源精电"
  },
  "688347": {
   "first_bp": 2,
@@ -950,6 +1069,13 @@
   "first_date": "2026-12-01",
   "last_date": "2026-12-01",
   "name": "三未信安"
+ },
+ "688502": {
+  "first_bp": 2,
+  "first_close": 522.02,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "茂莱光学"
  },
  "688535": {
   "first_bp": 1,
@@ -979,6 +1105,13 @@
   "last_date": "2026-11-30",
   "name": "中邮科技"
  },
+ "688696": {
+  "first_bp": 3,
+  "first_close": 110.8,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03",
+  "name": "极米科技"
+ },
  "688757": {
   "first_bp": 3,
   "first_close": 27.84,
@@ -990,7 +1123,7 @@
   "first_bp": 2,
   "first_close": 108.52,
   "first_date": "2026-11-19",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-03",
   "name": "影石创新"
  }
 }
