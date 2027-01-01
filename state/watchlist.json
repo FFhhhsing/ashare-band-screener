@@ -160,13 +160,6 @@
   "last_date": "2026-12-23",
   "name": "东鹏控股"
  },
- "003013": {
-  "first_bp": 1,
-  "first_close": 18.07,
-  "first_date": "2026-11-30",
-  "last_date": "2026-11-30",
-  "name": "地铁设计"
- },
  "003029": {
   "first_bp": 2,
   "first_close": 21.84,
@@ -425,13 +418,6 @@
   "first_date": "2026-12-31",
   "last_date": "2026-12-31",
   "name": "博思软件"
- },
- "300531": {
-  "first_bp": 1,
-  "first_close": 16.38,
-  "first_date": "2026-11-30",
-  "last_date": "2026-12-23",
-  "name": "优博讯"
  },
  "300573": {
   "first_bp": 3,
@@ -1322,13 +1308,6 @@
   "last_date": "2026-12-24",
   "name": "杭叉集团"
  },
- "603305": {
-  "first_bp": 1,
-  "first_close": 12.42,
-  "first_date": "2026-11-30",
-  "last_date": "2026-12-25",
-  "name": "旭升集团"
- },
  "603311": {
   "first_bp": 1,
   "first_close": 26.11,
@@ -1405,13 +1384,6 @@
   "first_date": "2026-12-29",
   "last_date": "2026-12-29",
   "name": "柯力传感"
- },
- "603667": {
-  "first_bp": 3,
-  "first_close": 53.7,
-  "first_date": "2026-11-30",
-  "last_date": "2026-12-15",
-  "name": "五洲新春"
  },
  "603697": {
   "first_bp": 1,
@@ -1567,13 +1539,6 @@
   "last_date": "2026-12-22",
   "name": "巴比食品"
  },
- "605599": {
-  "first_bp": 1,
-  "first_close": 15.8,
-  "first_date": "2026-11-30",
-  "last_date": "2026-11-30",
-  "name": "菜百股份"
- },
  "688017": {
   "first_bp": 2,
   "first_close": 288.15,
@@ -1594,13 +1559,6 @@
   "first_date": "2026-12-08",
   "last_date": "2026-12-08",
   "name": "山石网科"
- },
- "688069": {
-  "first_bp": 1,
-  "first_close": 34.71,
-  "first_date": "2026-11-30",
-  "last_date": "2026-12-08",
-  "name": "德林海"
  },
  "688077": {
   "first_bp": 2,
